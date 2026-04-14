@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VitalForge – Home</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><i class="bi bi-activity"></i> VitalForge</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="workouts.html">Workouts</a></li>
+                    <li class="nav-item"><a class="nav-link" href="diet.html">Diet Plans</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bmi.html">BMI Calculator</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+                <a href="workouts.html" class="btn btn-primary-custom ms-lg-3 mt-2 mt-lg-0">Start Journey</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero / Carousel Section -->
+    <header>
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1920&q=80"
+                        class="d-block w-100" alt="Gym">
+                    <div class="carousel-caption">
+                        <h1 class="display-3">Push Your Limits</h1>
+                        <p class="lead">State-of-the-art facilities for your strength journey.</p>
+                        <a href="workouts.html" class="btn btn-primary-custom btn-lg">Explore Workouts</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1920&q=80"
+                        class="d-block w-100" alt="Yoga">
+                    <div class="carousel-caption">
+                        <h1 class="display-3">Find Inner Peace</h1>
+                        <p class="lead">Discover wellness and flexibility with our Yoga plans.</p>
+                        <a href="workouts.html" class="btn btn-primary-custom btn-lg">Join Yoga</a>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="images/banner_nourish_body.png" class="d-block w-100" alt="Healthy Food">
+                    <div class="carousel-caption">
+                        <h1 class="display-3">Nourish Your Body</h1>
+                        <p class="lead">Custom diet plans to fuel your transformation.</p>
+                        <a href="diet.html" class="btn btn-primary-custom btn-lg">View Diet Plans</a>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Health Benefits Section -->
+    <section class="py-5 bg-white">
+        <div class="container py-4">
+            <h2 class="section-title text-center">Why Choose VitalForge?</h2>
+            <div class="row mt-5">
+                <div class="col-md-4 text-center mb-4">
+                    <div class="p-4 custom-card">
+                        <i class="bi bi-heart-pulse-fill text-green display-4 mb-3 d-block"></i>
+                        <h4 class="font-weight-bold">Expert Guidance</h4>
+                        <p class="text-muted">Professional trainers and nutritionist to guide you through every step of
+                            your fitness journey.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center mb-4">
+                    <div class="p-4 custom-card">
+                        <i class="bi bi-lightning-fill text-primary display-4 mb-3 d-block"
+                            style="color: var(--primary-color) !important;"></i>
+                        <h4 class="font-weight-bold">Dynamic Workouts</h4>
+                        <p class="text-muted">A varied selection of exercises ranging from intense cardio to relaxing
+                            and restorative yoga.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 text-center mb-4">
+                    <div class="p-4 custom-card">
+                        <i class="bi bi-apple text-green display-4 mb-3 d-block"></i>
+                        <h4 class="font-weight-bold">Balanced Diet</h4>
+                        <p class="text-muted">Tailored meal plans to provide the optimal nutrition for your specific
+                            body and fitness goals.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Workouts Section -->
+    <section class="py-5 bg-light">
+        <div class="container py-4">
+            <h2 class="section-title text-center">Featured Workouts</h2>
+            <div class="row mt-5">
+                <!-- Card 1 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card custom-card">
+                        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80"
+                            class="card-img-top" alt="Cardio">
+                        <div class="card-body">
+                            <span class="badge-category">Cardio</span>
+                            <h5 class="card-title font-weight-bold">Full Body HIIT</h5>
+                            <p class="card-text text-muted mb-3">A high-intensity workout to burn maximum calories and
+                                boost endurance.</p>
+                            <a href="workout-details.html" class="text-decoration-none text-gradient fw-bold">Explore <i
+                                    class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card custom-card">
+                        <img src="images/powerlifting_basics.png" class="card-img-top" alt="Strength">
+                        <div class="card-body">
+                            <span class="badge-category">Strength</span>
+                            <h5 class="card-title font-weight-bold">Powerlifting Basics</h5>
+                            <p class="card-text text-muted mb-3">Build solid foundational strength with classic lifts
+                                and expert techniques.</p>
+                            <a href="workout-details.html" class="text-decoration-none text-gradient fw-bold">Explore <i
+                                    class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card custom-card">
+                        <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=80"
+                            class="card-img-top" alt="Yoga">
+                        <div class="card-body">
+                            <span class="badge-category">Yoga</span>
+                            <h5 class="card-title font-weight-bold">Morning Vinyasa</h5>
+                            <p class="card-text text-muted mb-3">A refreshing morning yoga routine to stretch muscles
+                                and increase focus.</p>
+                            <a href="workout-details.html" class="text-decoration-none text-gradient fw-bold">Explore <i
+                                    class="bi bi-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-4">
+                <a href="workouts.html" class="btn btn-outline-dark rounded-pill px-4 py-2 fw-semibold">View All
+                    Workouts</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="text-center text-lg-start">
+        <div class="container p-4">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase mb-4 text-white"><i class="bi bi-activity"></i> VitalForge</h5>
+                    <p>Your ultimate destination for fitness, wellness, and healthy living. Start your transformation
+                        journey today.</p>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4 mb-md-0">
+                    <h5 class="text-uppercase mb-4 text-white">Quick Links</h5>
+                    <ul class="list-unstyled mb-0 d-flex flex-column gap-2">
+                        <li><a href="workouts.html">Workouts</a></li>
+                        <li><a href="diet.html">Diet Plans</a></li>
+                        <li><a href="bmi.html">BMI Calculator</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-12 mb-4 mb-md-0">
+                    <h5 class="text-uppercase mb-4 text-white">Contact Info</h5>
+                    <p><i class="bi bi-geo-alt me-2"></i> 123 Fitness Street, Wellness City</p>
+                    <p><i class="bi bi-envelope me-2"></i> info@vitalforge.com</p>
+                    <p><i class="bi bi-phone me-2"></i> +1 234 567 890</p>
+                </div>
+            </div>
+        </div>
+        <div class="text-center p-3" style="background-color: rgba(0, 0, 0, 0.2);">
+            © 2026 VitalForge. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="js/script.js"></script>
+</body>
+
+</html>
